@@ -93,7 +93,7 @@ sequenceDiagram
 ## Guia rapida
 
 ```bash
-git clone <tu-repo>
+git clone https://github.com/DavidCreat/analizador_rendimiento.git
 cd proyecto
 python analizador_rendimiento.py
 ```
